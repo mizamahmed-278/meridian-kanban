@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f6f7f9;
+  background-image:
+    radial-gradient(at 12% 0%, rgba(79, 70, 229, 0.045) 0px, transparent 48%),
+    radial-gradient(at 88% 0%, rgba(14, 165, 233, 0.04) 0px, transparent 42%);
+}
+
+/* Subtle horizontal board scrollbar */
+.board-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.board-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.board-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.board-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
